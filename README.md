@@ -1,4 +1,3 @@
-# Readme
 # Olá, eu sou o Alberto (Berto) 👋
 
 📍 Uberlândia, MG  
@@ -17,5 +16,8 @@ Construir um portfólio de projetos práticos em dados e atuar como Analista de 
 ## 🌎 Idiomas
 Português (nativo) · Espanhol (intermediário, em aprimoramento) · Inglês (intermediário, em aprimoramento)
 
+## 📂 Projetos
+- [Curso de Ciência de Dados](https://github.com/BertoRock/curso-ciencia-de-dados) – exercícios e projetos práticos do curso
+
 ## 📫 Contato
-[LinkedIn](www.linkedin.com/in/albertosilvadmin)
+[LinkedIn](https://www.linkedin.com/in/albertosilvadmin)
